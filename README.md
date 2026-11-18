@@ -1,12 +1,19 @@
 # PromoGen AI
 
-AI-powered Microdrama Promo Discovery System.
+**AI-powered Microdrama Promo Discovery System**
+
+PromoGen AI is a Streamlit-based application designed to discover, rank, and analyze promising promotional clips from microdrama screenplays.
+
+## Live Demo & GitHub Repository
+
+- **Live Application:** https://promogen-ai-aqz86ns7tg2sgtsn2z2fcb.streamlit.app/
+- **GitHub Repository:** https://github.com/Uday-Kumar193/PromoGen-AI
 
 ## Features
 
 - Explore processed screenplay episodes.
 - View recommended promotional clips.
-- Inspect hook, cliffhanger, strengths and weaknesses.
+- Inspect hooks, cliffhangers, strengths, and weaknesses.
 - Review Gemini evaluation scores.
 - Export ranking CSV and analysis JSON.
 
@@ -27,11 +34,11 @@ PromoGen_AI/
 ## Run in VS Code
 
 1. Extract the ZIP file.
-2. Open the PromoGen_AI folder in VS Code.
+2. Open the `PromoGen_AI` folder in VS Code.
 3. Open a terminal in the project folder.
 4. Create a virtual environment:
 
-   Windows:
+   **Windows:**
    ```bash
    python -m venv .venv
    .venv\Scripts\activate
@@ -53,6 +60,19 @@ PromoGen_AI/
 
 ## Current Prototype Scope
 
-This version displays and explores the previously generated
-promo recommendations. It does not yet run screenplay parsing
-or new Gemini analyses from uploaded files.
+This version displays and explores previously generated promotional recommendations. It supports reviewing candidate clips and their evaluation results. It does not yet run screenplay parsing or new Gemini analyses directly from uploaded files.
+
+## Technology Stack
+
+- Python
+- Streamlit
+- Pandas
+- Google Gemini API
+- JSON and CSV
+
+---
+
+**Developed by:** Uday Kumar  
+**Roll Number:** B230594EC  
+**Branch:** Electronics and Communication Engineering  
+**Institute:** NIT Calicut
