@@ -1,0 +1,146 @@
+[
+  {
+    "episode": "Episode 1",
+    "start": 30.0,
+    "end": 81.4,
+    "duration": 51.4,
+    "heuristic_score": 92.5,
+    "gemini_score": 92.0,
+    "final_score": 92.15,
+    "hook_score": 9,
+    "revelation_score": 10,
+    "emotion_score": 9,
+    "cliffhanger_score": 8,
+    "coherence_score": 10,
+    "recommendation": "Excellent",
+    "hook": "The segment opens immediately with a high-stakes visual of a wedding betrayal, forcing the viewer to instantly understand the conflict through Juliana's shock and the visual of the interlocked hands.",
+    "cliffhanger": "The final shot shifts focus to the father gripping his cane, leaving the viewer wondering if he is an accomplice to the betrayal or if he will intervene, creating a 'what happens next' tension.",
+    "promo_explanation": "This segment is a textbook microdrama hook. It establishes the 'betrayed bride' trope immediately, provides clear antagonists, and escalates the emotional stakes through dialogue that highlights the cruelty of the sister and the groom.",
+    "strengths": [
+      "High emotional resonance through the betrayal of both a lover and a sister.",
+      "Clear visual storytelling that requires no external context to understand the conflict.",
+      "Strong pacing that moves from shock to realization to confrontation.",
+      "Effective use of close-ups to emphasize the protagonist's heartbreak and the antagonists' malice."
+    ],
+    "weaknesses": [
+      "The dialogue is slightly exposition-heavy in the middle, though it serves the purpose of clarifying the betrayal.",
+      "The ending is a subtle cliffhanger that relies on the audience recognizing the father's potential power, which might be less impactful than a direct action."
+    ],
+    "rank": 1
+  },
+  {
+    "episode": "Episode 1",
+    "start": 60.0,
+    "end": 110.8,
+    "duration": 50.8,
+    "heuristic_score": 76.0,
+    "gemini_score": 82.0,
+    "final_score": 80.2,
+    "hook_score": 9,
+    "revelation_score": 8,
+    "emotion_score": 9,
+    "cliffhanger_score": 7,
+    "coherence_score": 8,
+    "recommendation": "Strong",
+    "hook": "The segment opens with an immediate, high-stakes conflict: a groom abruptly calling off a wedding at the altar, which provides an instant, visceral hook.",
+    "cliffhanger": "The segment ends with a stinging, dehumanizing insult from the sister, leaving the viewer to wonder how Juliana will respond to this total social and familial exile.",
+    "promo_explanation": "This segment is highly effective for a microdrama promo because it establishes a clear 'us vs. her' dynamic, high-stakes betrayal, and a classic 'fallen princess' trope that appeals to the target audience.",
+    "strengths": [
+      "Immediate emotional stakes that require no prior context",
+      "Strong visual contrast between the protagonist's vulnerability and the antagonists' cold malice",
+      "Fast-paced dialogue that escalates the conflict quickly",
+      "Clear character archetypes (the betrayed, the schemer, the cold matriarch)"
+    ],
+    "weaknesses": [
+      "The father's silence is powerful but might feel static for a fast-paced social media ad",
+      "The transition from the wedding altar to the family confrontation is dense with dialogue, which may need trimming for a 30-second version"
+    ],
+    "rank": 2
+  },
+  {
+    "episode": "Episode 36",
+    "start": 0.0,
+    "end": 52.0,
+    "duration": 52.0,
+    "heuristic_score": 66.0,
+    "gemini_score": 82.0,
+    "final_score": 77.2,
+    "hook_score": 8,
+    "revelation_score": 9,
+    "emotion_score": 9,
+    "cliffhanger_score": 8,
+    "coherence_score": 7,
+    "recommendation": "Strong",
+    "hook": "The scene opens with a high-stakes, intimate confrontation regarding a missing person, immediately establishing a mystery surrounding Alexander's disappearance.",
+    "cliffhanger": "The final line, 'And Rupert took Ashbourne,' introduces a new, high-stakes political or personal consequence that shifts the focus from Alexander's past to a current, ongoing threat.",
+    "promo_explanation": "This segment functions well as a 'truth-bomb' promo. It relies on the tension of a betrayal reveal, making it ideal for a dramatic trailer that highlights political conspiracy and personal vendetta.",
+    "strengths": [
+      "High emotional stakes driven by the mother-son dynamic",
+      "Clear, concise exposition of a betrayal plot",
+      "Strong visual contrast between the warm lighting and the cold, dark nature of the dialogue"
+    ],
+    "weaknesses": [
+      "Requires some prior knowledge of who 'Sterling', 'Rupert', and 'Ashbourne' are to fully grasp the gravity of the situation",
+      "Static setting might lack the visual kinetic energy needed for a fast-paced action promo"
+    ],
+    "rank": 3
+  },
+  {
+    "episode": "Episode 32",
+    "start": 0.0,
+    "end": 52.5,
+    "duration": 52.5,
+    "heuristic_score": 65.0,
+    "gemini_score": 82.0,
+    "final_score": 76.9,
+    "hook_score": 9,
+    "revelation_score": 7,
+    "emotion_score": 9,
+    "cliffhanger_score": 8,
+    "coherence_score": 8,
+    "recommendation": "Strong",
+    "hook": "The opening uses high-sensory imagery—the sound of sizzling parchment and the visual of a branding iron—to immediately establish a high-stakes, sadistic environment that demands viewer attention.",
+    "cliffhanger": "The segment ends on a powerful declaration of survival and defiance, leaving the viewer wondering how Juliana will escape her chains and what the consequences of her verbal retaliation will be.",
+    "promo_explanation": "This segment functions well as a promo because it clearly defines the power dynamic between the antagonist (Catherine) and the protagonist (Juliana). It transitions from a scene of victimhood to one of psychological empowerment, which is a classic trope for microdrama engagement.",
+    "strengths": [
+      "Strong visual contrast between the opulent villain and the chained protagonist",
+      "Pacing allows for a clear shift in character agency",
+      "High emotional stakes established through the destruction of a sentimental object",
+      "Dialogue is sharp and punchy, ideal for short-form content"
+    ],
+    "weaknesses": [
+      "The 'revelation' is more of a character beat than a plot twist",
+      "Lack of context regarding the 'ledger' might confuse viewers unfamiliar with the series",
+      "The setting is static, which may limit visual variety in a fast-paced trailer"
+    ],
+    "rank": 4
+  },
+  {
+    "episode": "Episode 27",
+    "start": 10.0,
+    "end": 51.5,
+    "duration": 41.5,
+    "heuristic_score": 54.5,
+    "gemini_score": 78.0,
+    "final_score": 70.95,
+    "hook_score": 7,
+    "revelation_score": 9,
+    "emotion_score": 8,
+    "cliffhanger_score": 9,
+    "coherence_score": 6,
+    "recommendation": "Moderate",
+    "hook": "The segment opens with a high-stakes mystery regarding a ring and a hidden identity, immediately establishing a secret that demands the viewer's attention.",
+    "cliffhanger": "The sudden, violent intrusion of the Blond Nobleman and the royal guard creates an immediate physical threat, cutting off the critical question of the husband's identity.",
+    "promo_explanation": "This segment works well as a promo because it balances intimate character drama with a sudden shift into high-tension action. It effectively uses the 'secret identity' trope to build intrigue, while the final 5 seconds provide a jarring, high-energy transition that serves as a perfect 'tune-in' hook.",
+    "strengths": [
+      "Strong emotional stakes involving a lost son and a mysterious veteran.",
+      "Excellent pacing that transitions from a quiet, dialogue-heavy reveal to a sudden, violent interruption.",
+      "The visual of the Ashbourne crest ring serves as a clear, tangible plot device."
+    ],
+    "weaknesses": [
+      "Viewers unfamiliar with the series may be confused by the relationship between Juliana and the Dowager Duchess.",
+      "The dialogue regarding the 'Peninsula' and 'Ashbourne crest' requires some prior context to fully grasp the weight of the revelation."
+    ],
+    "rank": 5
+  }
+]

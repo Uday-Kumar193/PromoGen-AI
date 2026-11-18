@@ -1,0 +1,6 @@
+Rank,Episode,Start,End,Duration,Heuristic,Gemini,Final Score,Recommendation
+1,Episode 1,30.0,81.4,51.4,92.5,92.0,92.15,Excellent
+2,Episode 1,60.0,110.8,50.8,76.0,82.0,80.2,Strong
+3,Episode 36,0.0,52.0,52.0,66.0,82.0,77.2,Strong
+4,Episode 32,0.0,52.5,52.5,65.0,82.0,76.9,Strong
+5,Episode 27,10.0,51.5,41.5,54.5,78.0,70.95,Moderate

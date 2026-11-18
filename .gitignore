@@ -1,0 +1,19 @@
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
